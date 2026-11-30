@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P05	plwALS	Regular	1	Conv	BEACHES	IEACHES	I.E.A.C.H.E.S.En	85.7	72.43	87.5	1	27.29	0	4.970316167333977	12.5

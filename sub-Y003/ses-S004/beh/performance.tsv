@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y03	YC	Regular	1	Conv	SKYDIVING	SDYK3VI9X	S.D.Y.K.3.V.I.9.X.En	44.4	231.95	50	5	4.34	0	1.0347057555507653	50

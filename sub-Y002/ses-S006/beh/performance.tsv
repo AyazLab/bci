@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y02	YC	Regular	2	Conv	FRIED RICE	FXYJD RIDE	E.DC.8.S.X.DW.F.X.Y.J.D.Sp.R.I.I.DC.D.E.En	60	362.74	52.63	8	5.72	-72.72727272727273	0.9924463803275072	50

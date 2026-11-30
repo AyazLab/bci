@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C07	AMC	LLM	2	Conv	HELPING OUT	HELPING OUT	HELPINGSpOUT.En	100	31.85	100	0	20.05	83.33333333333333	20.722135007849293	0

@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P05	plwALS	Regular	1	Copy	PLEASE REPOSITION PILLOW	PLEASE RKPOSITIOB CFLLOW	P.L.E.A.S.E.Sp.R.K.P.O.S.I.T.I.O.B.Sp.C.F.L.L.O.W.En	83.3	314.18	84	4	18.34	0	3.8194665478388186	16

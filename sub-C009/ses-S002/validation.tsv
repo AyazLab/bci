@@ -1,0 +1,3 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	stopped_by_user	EHQS	EH0SH4X	75.0	3	7	42.9	60.96
+2	completed	EHQS	EHQISY	75.0	4	7	57.1	91.49

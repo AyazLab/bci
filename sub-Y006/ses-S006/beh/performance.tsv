@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y06	YC	Regular	2	Conv	PUT ON WATCH	PUT ON WATCH	P.U.T.Sp.O.N.Sp.W.A.T.7.DC.C.H.En	100	284.83	93.33	1	14.59	-15.384615384615383	2.527823614085595	7.142857142857143

@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P04	plwALS	Regular	2	Conv	DALLAS	DALLAS	D.A.L.9.DC.L.A.S.En	100	127.18	88.89	1	17.97	-28.571428571428573	2.8306337474445664	12.5

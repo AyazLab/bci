@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C02	AMC	LLM	1	Copy	PLEASE REPOSITION PILLOW	PLEASE REPOSITION PILLOW	PLEASESp.F.DC.R.E.P.O.S.REPOSITIONSp.I.D.DC.U.DW.P.I.L.L.W.DC.O.W.En	100	780.72	78.26	4	6.04	8	1.8444512757454656	21.05263157894737

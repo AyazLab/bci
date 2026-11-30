@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P01	plwALS	LLM	2	Conv	READ	READ	READ.En	100	15.47	100	0	41.28	60	15.51389786683904	0

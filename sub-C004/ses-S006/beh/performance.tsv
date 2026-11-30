@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C04	AMC	Regular	2	Conv	LAUNDRY	LAUNDRY	L.A.U.N.D.R.Y.En	100	98.36	100	0	25.97	0	4.270028466856446	0

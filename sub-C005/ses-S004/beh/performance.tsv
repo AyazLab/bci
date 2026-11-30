@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C05	AMC	Regular	1	Conv	ICELAND	ICELAND	6.DC.H.DC.I.C.E.L.A.O.DC.N.D.En	100	171.33	78.57	2	16.86	-75	2.451409560497286	18.181818181818183

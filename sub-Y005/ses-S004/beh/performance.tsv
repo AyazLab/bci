@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y05	YC	Regular	1	Conv	THE BEAR	8YY JEAR	8.Y.Y.Sp.J.E.A.R.En	50	136.53	55.56	4	7.84	0	1.7578554163920015	44.44444444444444

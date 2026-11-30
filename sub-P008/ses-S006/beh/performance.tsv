@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P08	plwALS	Regular	2	Conv	CHICK FIL A	CHICK C1L AQ	C.H.DW.C.H.I.C.K.Sp.6.DC.C.1.L.Sp.A.8.DC.Q.Z.DC.En	81.8	420.25	63.64	7	7.71	-83.33333333333333	1.2849494348602024	38.888888888888886

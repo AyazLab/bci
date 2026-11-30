@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P04	plwALS	LLM	1	Conv	DALLAS	DALLAS	DALLAS.En	100	38.92	100	0	16.41	71.42857142857143	9.2497430626927	0

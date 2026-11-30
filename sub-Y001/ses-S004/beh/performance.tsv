@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y01	YC	Regular	1	Conv	CLASSICAL	CLASSICAL	C.L.A.S.1.H.B.DC.2.DC.DC.DC.S.I.C.A.L.En	100	242.64	77.78	3	15.06	-80	2.225519287833828	21.428571428571427

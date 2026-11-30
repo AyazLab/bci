@@ -1,0 +1,2 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	completed	BLQS	BLQS	100.0	5	5	100.0	77.60

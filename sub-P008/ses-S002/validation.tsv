@@ -1,0 +1,2 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	stopped_by_user	BLQX	BLQ9F	75.0	3	5	60.0	82.83

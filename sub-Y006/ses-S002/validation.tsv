@@ -1,0 +1,3 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	stopped_by_user	CIN6	CINSV	75.0	3	5	60.0	99.12
+2	completed	DKMX	DKMX	100.0	5	5	100.0	97.50

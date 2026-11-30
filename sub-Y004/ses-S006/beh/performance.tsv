@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y04	YC	Regular	2	Conv	THE WIZARD OF OZ	THE WIZARD OF OZ	T.H.E.Sp.W.P.W.DC.DC.I.Z.A.R.2.DC.Z.DC.B.7.D.1.DW.W.I.Z.A.R.D.Sp.O.F.Sp.I.F.DW.O.M.W.W.DW.O.D.DC.Z.En	100	793.04	68.89	12	9.48	-164.7058823529412	1.2105316251387068	32.432432432432435

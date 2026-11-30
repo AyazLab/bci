@@ -1,0 +1,3 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	completed	ELNU	ELNU	100.0	5	5	100.0	95.59
+2	stopped_by_user	DLNU	DLNUB	100.0	4	5	80.0	83.90

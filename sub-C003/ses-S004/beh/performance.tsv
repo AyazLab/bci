@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C03	AMC	Regular	1	Conv	PLAYING ACCORDION	PLA33NH9ACCORDION	P.L.A.C.DC.3.G.DC.3.N.H.9.A.C.C.O.R.D.I.O.N.En	76.5	388.12	77.27	5	11.38	-22.22222222222222	2.0096877254457386	25

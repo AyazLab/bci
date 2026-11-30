@@ -1,0 +1,144 @@
+P300 SPELLER CALIBRATION MODEL RESULTS
+
+=== Calibration report 1 of 3 ===
+
+P300 SPELLER SWLDA MODEL REPORT
+============================================================
+
+Training Date: 20260212_120348
+XDF File: ../data/sub-P005/ses-S001/eeg/sub-P005_ses-S001_task-Default_acq-260212_run-001_eeg.xdf
+
+DATA INFORMATION
+------------------------------------------------------------
+Total epochs: 1789
+Target epochs: 198
+Non-target epochs: 1591
+Channels: Fz, Cz, P3, Pz, P4, PO7, PO8, Oz
+Sampling rate: 20.833333333333332 Hz
+Epoch window: [0.0, 0.8] s
+
+PREPROCESSING
+------------------------------------------------------------
+Notch filter: 60.0 Hz
+Bandpass filter: 0.5-30.0 Hz
+
+SWLDA PARAMETERS
+------------------------------------------------------------
+Max features: 60
+p_enter: 0.05
+p_remove: 0.15
+Features selected: 38
+
+PERFORMANCE
+------------------------------------------------------------
+Cross-validation accuracy: 0.941 +/- 0.020
+Cross-validation AUC: 0.934 +/- 0.032
+
+FOLD-BY-FOLD RESULTS
+------------------------------------------------------------
+Fold 1: 0.939
+Fold 2: 0.927
+Fold 3: 0.933
+Fold 4: 0.927
+Fold 5: 0.911
+Fold 6: 0.927
+Fold 7: 0.955
+Fold 8: 0.939
+Fold 9: 0.972
+Fold 10: 0.978
+
+
+=== Calibration report 2 of 3 ===
+
+P300 SPELLER SWLDA MODEL REPORT
+============================================================
+
+Training Date: 20260212_122221
+XDF File: ../data/sub-P005/ses-S001/eeg/sub-P005_ses-S001_task-Default_acq-260212_run-001_eeg.xdf
+
+DATA INFORMATION
+------------------------------------------------------------
+Total epochs: 1800
+Target epochs: 200
+Non-target epochs: 1600
+Channels: Fz, Cz, P3, Pz, P4, PO7, PO8, Oz
+Sampling rate: 20.833333333333332 Hz
+Epoch window: [0.0, 0.8] s
+
+PREPROCESSING
+------------------------------------------------------------
+Notch filter: 60.0 Hz
+Bandpass filter: 0.5-30.0 Hz
+
+SWLDA PARAMETERS
+------------------------------------------------------------
+Max features: 60
+p_enter: 0.05
+p_remove: 0.15
+Features selected: 27
+
+PERFORMANCE
+------------------------------------------------------------
+Cross-validation accuracy: 0.943 +/- 0.016
+Cross-validation AUC: 0.936 +/- 0.032
+
+FOLD-BY-FOLD RESULTS
+------------------------------------------------------------
+Fold 1: 0.956
+Fold 2: 0.944
+Fold 3: 0.917
+Fold 4: 0.956
+Fold 5: 0.933
+Fold 6: 0.944
+Fold 7: 0.928
+Fold 8: 0.928
+Fold 9: 0.972
+Fold 10: 0.950
+
+
+=== Calibration report 3 of 3 ===
+
+P300 SPELLER SWLDA MODEL REPORT
+============================================================
+
+Training Date: 20260212_130425
+XDF File: ../data/sub-P005/ses-S001/eeg/sub-P005_ses-S001_task-Default_acq-260212_run-002_eeg.xdf
+
+DATA INFORMATION
+------------------------------------------------------------
+Total epochs: 1800
+Target epochs: 200
+Non-target epochs: 1600
+Channels: Fz, Cz, P3, Pz, P4, PO7, PO8, Oz
+Sampling rate: 20.833333333333332 Hz
+Epoch window: [0.0, 0.8] s
+
+PREPROCESSING
+------------------------------------------------------------
+Notch filter: 60.0 Hz
+Bandpass filter: 0.5-30.0 Hz
+
+SWLDA PARAMETERS
+------------------------------------------------------------
+Max features: 60
+p_enter: 0.05
+p_remove: 0.15
+Features selected: 36
+
+PERFORMANCE
+------------------------------------------------------------
+Cross-validation accuracy: 0.947 +/- 0.017
+Cross-validation AUC: 0.944 +/- 0.035
+
+FOLD-BY-FOLD RESULTS
+------------------------------------------------------------
+Fold 1: 0.961
+Fold 2: 0.972
+Fold 3: 0.928
+Fold 4: 0.967
+Fold 5: 0.928
+Fold 6: 0.939
+Fold 7: 0.917
+Fold 8: 0.956
+Fold 9: 0.950
+Fold 10: 0.950

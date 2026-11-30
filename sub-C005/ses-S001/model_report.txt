@@ -1,0 +1,44 @@
+P300 SPELLER SWLDA MODEL REPORT
+============================================================
+
+Training Date: 20260219_121702
+XDF File: ../../data/sub-C005/ses-S001/eeg/sub-C005_ses-S001_task-Default_acq-260219_run-001_eeg.xdf
+
+DATA INFORMATION
+------------------------------------------------------------
+Total epochs: 1800
+Target epochs: 200
+Non-target epochs: 1600
+Channels: Fz, Cz, P3, Pz, P4, PO7, PO8, Oz
+Sampling rate: 20.833333333333332 Hz
+Epoch window: [0.0, 0.8] s
+
+PREPROCESSING
+------------------------------------------------------------
+Notch filter: 60.0 Hz
+Bandpass filter: 0.5-30.0 Hz
+
+SWLDA PARAMETERS
+------------------------------------------------------------
+Max features: 60
+p_enter: 0.05
+p_remove: 0.15
+Features selected: 20
+
+PERFORMANCE
+------------------------------------------------------------
+Cross-validation accuracy: 0.923 +/- 0.014
+Cross-validation AUC: 0.914 +/- 0.038
+
+FOLD-BY-FOLD RESULTS
+------------------------------------------------------------
+Fold 1: 0.950
+Fold 2: 0.922
+Fold 3: 0.933
+Fold 4: 0.922
+Fold 5: 0.917
+Fold 6: 0.939
+Fold 7: 0.917
+Fold 8: 0.900
+Fold 9: 0.917
+Fold 10: 0.911

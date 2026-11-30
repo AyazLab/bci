@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y07	YC	Regular	1	Conv	RISOTTO	RISOTTO	F.DC.R.I.X.DC.S.O.T.X.DC.T.O.En	100	265.6	78.57	2	10.88	-75	1.5813253012048192	18.181818181818183

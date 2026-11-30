@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y02	YC	LLM	1	Conv	FRIED RICE	FRIED RICE	FRIEDSpRICE.En	100	92.992	100	0	6.87	81.81818181818181	6.45216792842395	0

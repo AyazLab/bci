@@ -1,0 +1,7 @@
+session_id	system	system_order	task
+ses-S001	n/a	n/a	Calibration
+ses-S002	n/a	n/a	Validation
+ses-S003	LLM	1	Copy
+ses-S004	LLM	1	Conv
+ses-S005	Regular	2	Copy
+ses-S006	Regular	2	Conv

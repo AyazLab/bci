@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y09	YC	Regular	1	Conv	CHIPS	CHIPS	C.4.DC.H.M.DC.P.S.En	100	91.21	80	1	23.31	-50	3.289113035851332	14.285714285714286

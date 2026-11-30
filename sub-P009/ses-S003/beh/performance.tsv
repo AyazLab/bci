@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P09	plwALS	Regular	1	Copy	PLEASE REPOSITION PILLOW	6JQASE REPOSITION PILLOW	6.J.Q.A.S.E.Sp.R.E.P.O.S.I.T.I.O.N.Sp.P.I.L.L.O.W.En	87.5	592.495	88	3	10.53	0	2.126600224474468	12

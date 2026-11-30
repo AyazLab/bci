@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C03	AMC	LLM	2	Conv	PLAYING ACCORDION	PLAYING ACCORDION	PLAYINGSpACCORDION.En	100	33.91	100	0	18.83	88.88888888888889	30.079622530227077	0

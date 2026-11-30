@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y06	YC	LLM	1	Conv	PUT ON WATCH	PUT ON WATCH	PUTSpONSpWATCH.En	100	38.38	100	0	16.64	84.61538461538461	18.759770713913497	0

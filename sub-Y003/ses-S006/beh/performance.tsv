@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y03	YC	LLM	2	Conv	SKYDIVING	SKYDIVING	SKYDIVING.En	100	51.49	100	0	12.4	80	10.487473295785588	0

@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C01	AMC	Regular	1	Conv	WITH FAMILY	WITH FAMILY	W.G.DC.L.DC.I.T.H.Sp.Z.DC.F.A.M.I.L.Y.En	100	258.54	83.33	3	15.84	-50	2.55279647249942	20

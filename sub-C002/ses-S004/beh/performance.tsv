@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C02	AMC	LLM	1	Conv	TEA	TEA	TEA.En	100	37.03	100	0	17.25	50	4.860923575479341	0

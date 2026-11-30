@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y04	YC	LLM	1	Conv	THE WIZARD OF OZ	THE WIZARD OF OZ	THESpWIZARDSpOFSpOZ.En	100	25.33	100	0	25.21	88.23529411764706	37.8997236478484	0

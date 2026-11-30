@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C01	AMC	LLM	2	Conv	WITH FAMILY	WITH FAMILY	WITHSpFAMILY.En	100	23.88	100	0	26.74	83.33333333333333	27.638190954773872	0

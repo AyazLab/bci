@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C02	AMC	Regular	2	Conv	TEA	TEA	T.E.A.En	100	49.91	100	0	25.59	0	3.60649168503306	0

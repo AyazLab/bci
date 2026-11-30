@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C05	AMC	LLM	2	Conv	ICELAND	ICELAND	ICELAND.En	100	25.33	100	0	25.21	75	16.581129095933676	0

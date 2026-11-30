@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C07	AMC	Regular	1	Conv	HELPING OUT	HELPING OUT	H.E.L.P.I.N.G.Sp.O.U.T.DW.F.DC.O.2.DC.U.N.DC.T.U.DC.En.	100	380.06	79.17	4	13.2	-100	1.7365679103299478	21.05263157894737

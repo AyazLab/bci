@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y05	YC	LLM	2	Copy	PLEASE REPOSITION PILLOW	PLEASE REPOSIPSON PILLOW	PLEASESp.R.E.P.O.S.I.A.REPOSTION.O.DW.R.E.P.O.S.I.P.S.O.N.Sp.P.I.L.PILLOW.En	91.7	906.49	82.22	5	6.62	-8	1.4561660911868857	19.23076923076923

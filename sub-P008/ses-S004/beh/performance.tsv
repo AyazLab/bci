@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P08	plwALS	LLM	1	Conv	CHICK FIL A	CHICK FIL A	CHICKSpFILSpA.En	100	31.87	100	0	20.04	83.33333333333333	20.70913084405397	0

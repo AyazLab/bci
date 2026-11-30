@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P09	plwALS	Regular	1	Conv	SNOWBIRD	SNOWBIRD	S.N.O.W.B.U.DC.DW.Z.DC.S.S.DC.N.O.W.B.I.R.D.En	100	571.295	80.95	3	7.97	-133.33333333333334	0.8401963959075435	17.647058823529413

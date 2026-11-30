@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C06	AMC	Regular	2	Conv	PRETTY WOMAN	PRETTY US3A4	P.R.E.T.T.Y.Sp.W.O.K.7.DC.D.M.X.DW.U.S.3.A.4.En	66.7	740.96	54.55	9	3.43	-69.23076923076923	0.6478082487583675	45

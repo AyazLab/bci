@@ -1,0 +1,2 @@
+attempt	status	target_text	output_text	performance_pct	correct_selections	total_selections	selection_accuracy_pct	duration_seconds
+1	stopped_by_user	BKOV	BKOVA	100.0	4	5	80.0	85.21

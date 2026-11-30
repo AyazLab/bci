@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+P05	plwALS	LLM	2	Conv	BEACHES	BEACHES	BEACHES.En	100	25.35	100	0	25.19	75	16.568047337278106	0

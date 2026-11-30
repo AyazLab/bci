@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+Y05	YC	LLM	2	Conv	THE BEAR	THE BEAR	THESpBEAR.En	100	31.85	100	0	20.05	77.77777777777777	15.070643642072213	0

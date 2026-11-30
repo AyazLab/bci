@@ -1,0 +1,2 @@
+subject_code	cohort	system	system_order	task	target_string	output_string	selections	performance	duration	selection_accuracy	error_count	itr	net_selection_savings_pct	net_characters_per_minute	selection_error_rate_pct
+C06	AMC	LLM	1	Conv	PRETTY WOMAN	PRETTY WOMAN	PRETTYSpWoman.En	100	70.94	100	0	9	84.61538461538461	10.149422046800114	0
